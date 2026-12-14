@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132038"/>
+      <stop offset="60%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#07181A"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="36" y1="22" x2="92" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E299"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A781E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded Obsidian Icon Canvas -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)" stroke="#D4AF37" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#glow)"/>
+
+  <!-- Pointed Mihrab Arch -->
+  <path d="M38 102V58C38 41 51 29 64 22C77 29 90 41 90 58V102" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 102V60C46 47 55 37.5 64 32C73 37.5 82 47 82 60V102" stroke="url(#gold)" stroke-opacity="0.45" stroke-width="1.75" stroke-linecap="round"/>
+
+  <!-- Subtle Crescent -->
+  <path d="M68.5 46.5C64.2 47.4 61 51.2 61 55.8C61 61 65.2 65.2 70.4 65.2C72.2 65.2 73.9 64.7 75.3 63.8C73.4 67.3 69.7 69.6 65.4 69.6C59.2 69.6 54.2 64.6 54.2 58.4C54.2 52.2 59.2 47.2 65.4 47.2C66.5 47.2 67.5 47 68.5 46.5Z" fill="url(#gold)"/>
+
+  <!-- 8-Point Geometric Rub el Hizb Star -->
+  <g transform="translate(64 82)">
+    <rect x="-5.5" y="-5.5" width="11" height="11" stroke="url(#gold)" stroke-width="1.6" fill="none"/>
+    <rect x="-5.5" y="-5.5" width="11" height="11" transform="rotate(45)" stroke="url(#gold)" stroke-width="1.6" fill="none"/>
+    <circle cx="0" cy="0" r="2" fill="#34D399"/>
+  </g>
+</svg>

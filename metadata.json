@@ -1,0 +1,6 @@
+{
+  "name": "Mihrab",
+  "description": "Cross-platform Islamic Prayer Times desktop widget with accurate Adhan calculation, live countdowns, Iqama alerts, and daily prayer streak tracking.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
