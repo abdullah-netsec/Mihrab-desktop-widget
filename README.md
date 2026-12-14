@@ -112,19 +112,26 @@ npm run dev
 #### Step 1 — Install Common Prerequisites
 1. **Node.js 20+** — Download from [nodejs.org](https://nodejs.org)
 2. **Rust Toolchain** — Install via [rustup.rs](https://rustup.rs):
-   ```bash
-   curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-   ```
+   - **Windows (PowerShell / CMD):**
+     ```powershell
+     winget install Rustlang.Rustup
+     ```
+     *(Then close and reopen your terminal so `cargo` and `rustc` are in `PATH`.)*
+   - **macOS / Linux:**
+     ```bash
+     curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+     ```
 
 #### Step 2 — Install Platform-Specific Native Dependencies
 
-<details>
+<details open>
 <summary><b>🪟 Windows 10 / 11</b></summary>
 
-1. Install **Microsoft C++ Build Tools** (select *Desktop development with C++*):
+1. Install **Microsoft Visual Studio Build Tools** with the **Desktop development with C++** workload:
    ```powershell
-   winget install Microsoft.VisualStudio.2022.BuildTools
+   winget install Microsoft.VisualStudio.2022.BuildTools --override "--quiet --wait --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"
    ```
+   *(If you already installed Build Tools without C++, open **Visual Studio Installer → Modify → check "Desktop development with C++"**.)*
 2. Verify **WebView2 Runtime** is installed (pre-installed on Windows 11 and modern Windows 10).
 
 </details>
@@ -159,9 +166,12 @@ npm run dev
 
 </details>
 
-#### Step 3 — Install Project & Tauri v2 Packages
+#### Step 3 — Open the Project Folder & Install Tauri v2 Packages
+
+> **Important:** Download/extract (or clone) the Mihrab project first, then **`cd` into the project folder** (the folder containing `package.json` and `src-tauri/`) before running any `npm` or `tauri` commands.
 
 ```bash
+cd path/to/mihrab
 npm install
 npm install -D @tauri-apps/cli@2
 npm install @tauri-apps/api@2 @tauri-apps/plugin-notification @tauri-apps/plugin-autostart
